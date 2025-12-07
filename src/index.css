@@ -1,0 +1,37 @@
+/* Her şey kutu modelinde düzgün çalışsın */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Temel font ayarı */
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Gövde: arka planı artık App.jsx veriyor */
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* React kök elemanı tüm ekranı kaplasın */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Basit link stili (isteğe bağlı) */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Buton için genel stil (bizim inline stiller zaten üzerine yazar) */
+button {
+  font-family: inherit;
+}
